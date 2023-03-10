@@ -1,0 +1,3 @@
+2023-03-10
+* 프로젝트 초기 설정
+* aws 설정 ( https://www.inflearn.com/course/aws-%ED%95%B5%EC%8B%AC-%EC%8B%A4%EC%8A%B5) 참고
